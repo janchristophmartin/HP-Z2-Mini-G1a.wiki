@@ -1,8 +1,8 @@
 Welcome to the HP-Z2-Mini-G1a wiki!
 
- HP Z2 Mini G1a Workstation - SSD Upgrade and Cooling
+HP Z2 Mini G1a Workstation - SSD Upgrade and Cooling
 
-My HP Z2 Mini G1a came with a Samsung 2TB NVME SSD which is far below my internal storage needs, and I wanted to make use of the second M.2 NVME slot on the mainboard. While the service guide clearly lists the part number P33960-001 for a separate heatsink, it was nowhere to obtain in Germany and HP's part picker listed it at more than 60€ which I found a bit steep.
+# My HP Z2 Mini G1a came with a Samsung 2TB NVME SSD which is far below my internal storage needs, and I wanted to make use of the second M.2 NVME slot on the mainboard. While the service guide clearly lists the part number P33960-001 for a separate heatsink, it was nowhere to obtain in Germany and HP's part picker listed it at more than 60€ which I found a bit steep.
 
 Opening the case made clear, that there's not much space between the SSDs and the fans for the CPU heatsink. Plus the original heatsink appears quite flimsy with a height of just around 3.5 mm and the bracket being the closest part to the fan underside.
 
